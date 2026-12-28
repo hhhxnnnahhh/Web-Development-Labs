@@ -1,0 +1,19 @@
+{
+  "name": "cse343-lab10",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 10 - Docker, Railway, and GitHub Actions CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
